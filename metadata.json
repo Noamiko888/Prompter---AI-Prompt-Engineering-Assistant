@@ -1,0 +1,5 @@
+{
+  "name": "Prompter - AI Prompt Engineering Assistant",
+  "description": "An AI-powered assistant that helps users generate effective prompts for various AI tools. Select a tool, describe your task, and get an optimized prompt based on best practices.",
+  "requestFramePermissions": []
+}
